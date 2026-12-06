@@ -1,2 +1,11 @@
-# sb-test-page
-Test page for overrock-works
+# overrock-works
+
+クリエイター向けのテンプレートと小さな Web ツールを扱う、overrock-works のテスト用シングルページです。ブランド名、短いタグライン、準備中の商品カード（テンプレート / Web ツール / 素材）を置いています。
+
+GitHub Pages で **`main` ブランチのルート（`/`）** から、ビルドなしでそのまま公開します。Jekyll を通さないよう `.nojekyll` を置いています。ローカルでは `index.html` をブラウザで開くか、静的ファイルサーバでルートを配信すれば同じ内容を確認できます。
+
+## ファイル
+
+- `index.html` — ページ本体
+- `style.css` — スタイル
+- `script.js` — スクロール時のフェードイン
